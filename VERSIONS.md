@@ -5,32 +5,39 @@ Current versions of all skills. Agents can compare against local versions to che
 | Skill | Version | Last Updated | Kamal Docs |
 |-------|---------|--------------|------------|
 | kamal | 1.0.0 | 2026-10-12 | 2.12.0 (`c700a5b`) |
-| setup | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| config | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
+| setup | 1.0.0 | 2026-06-30 | 2.13.0 (`363484c`) |
+| config | 1.0.0 | 2026-06-30 | 2.13.0 (`363484c`) |
 | deploy | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
 | build | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| rollback | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| servers | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
+| rollback | 1.0.1 | 2026-12-19 | 2.13.0 (`363484c`) |
+| servers | 1.0.0 | 2026-06-30 | 2.13.0 (`363484c`) |
 | env | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
 | secrets | 1.0.1 | 2026-10-20 | 2.12.0 (`c700a5b`) |
 | registry | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| proxy | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| accessories | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
+| proxy | 1.1.0 | 2026-12-19 | 2.13.0 (`363484c`) |
+| accessories | 1.1.0 | 2026-12-19 | 2.13.0 (`363484c`) |
 | ssh | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
 | cron | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
 | rollout | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
 | logging | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| app | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| hooks | 1.0.1 | 2026-10-12 | 2.12.0 (`c700a5b`) |
+| app | 1.0.1 | 2026-12-19 | 2.13.0 (`363484c`) |
+| hooks | 1.1.0 | 2026-12-19 | 2.13.0 (`363484c`) |
 | prune | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
 | aliases | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
 | remove | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| upgrade | 1.0.0 | 2026-06-30 | 2.12.0 (`c700a5b`) |
-| server-hardening | 1.0.0 | 2026-07-06 | 2.12.0 (`c700a5b`) |
-| ci-deploy | 1.1.0 | 2026-10-20 | 2.12.0 (`c700a5b`) |
-| local-ci-deploy | 1.0.0 | 2026-10-12 | 2.12.0 (`c700a5b`) |
+| upgrade | 1.0.0 | 2026-06-30 | 2.13.0 (`363484c`) |
+| server-hardening | 1.0.0 | 2026-07-06 | 2.13.0 (`363484c`) |
+| ci-deploy | 1.1.0 | 2026-10-20 | 2.13.0 (`363484c`) |
+| local-ci-deploy | 1.0.0 | 2026-10-12 | 2.13.0 (`363484c`) |
 
 ## Recent Changes
+
+### hooks 1.1.0, accessories 1.1.0, proxy 1.1.0, app 1.0.1, rollback 1.0.1 (2026-12-19)
+
+- `hooks`: documented the new `pre-app-remove` and `post-app-remove` hooks, which run around `kamal app remove` (and `kamal remove`).
+- `accessories`: ports must include the bind address (`ip:host:container`); without one Docker binds all interfaces and the port is public. Added the `0.0.0.0` and IPv6 forms and noted that it also applies to `publish` in `options`.
+- `proxy`: documented the `KAMAL_PROXY_READ_HEADER_TIMEOUT`, `KAMAL_PROXY_REQUEST_BODY_TIMEOUT` and `KAMAL_PROXY_IDLE_TIMEOUT` environment variables (set with `env` in `proxy/run/options`), and that `run.version` defaults to the minimum kamal-proxy version Kamal supports.
+- `app`, `rollback`: `kamal version` example output updated to `2.13.0`.
 
 ### ci-deploy 1.1.0, secrets 1.0.1 (2026-10-20)
 

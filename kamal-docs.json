@@ -23,9 +23,9 @@
         "docs/configuration/proxy.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "aliases": {
@@ -49,9 +49,9 @@
         "docs/configuration/aliases.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "build": {
@@ -89,9 +89,9 @@
         "docs/commands/init.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "cron": {
@@ -142,14 +142,16 @@
         "docs/hooks/pre-deploy.md",
         "docs/hooks/pre-app-boot.md",
         "docs/hooks/post-app-boot.md",
+        "docs/hooks/pre-app-remove.md",
+        "docs/hooks/post-app-remove.md",
         "docs/hooks/post-deploy.md",
         "docs/hooks/pre-proxy-reboot.md",
         "docs/hooks/post-proxy-reboot.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "logging": {
@@ -173,9 +175,9 @@
         "docs/upgrading/proxy-changes.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "prune": {
@@ -225,9 +227,9 @@
         "docs/configuration/overview.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "rollout": {
@@ -263,9 +265,9 @@
         "docs/commands/server.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "servers": {
@@ -276,9 +278,9 @@
         "docs/configuration/proxy.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "setup": {
@@ -296,9 +298,9 @@
         "docs/configuration/overview.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "ssh": {
@@ -331,9 +333,9 @@
         "docs/hooks/post-proxy-reboot.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-06-30"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "ci-deploy": {
@@ -351,9 +353,9 @@
         "docs/installation/dockerized.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-10-12"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "local-ci-deploy": {
@@ -365,9 +367,9 @@
         "docs/commands/rollback.md"
       ],
       "verified": {
-        "sha": "c700a5b49ca296cf48e865bae881ec7becf6ecdc",
-        "kamal": "2.12.0",
-        "date": "2026-10-12"
+        "sha": "363484cf2986e4ba8e42fb03ef931cc192798b24",
+        "kamal": "2.13.0",
+        "date": "2026-12-19"
       }
     },
     "kamal": {

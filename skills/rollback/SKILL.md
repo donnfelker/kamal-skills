@@ -2,7 +2,7 @@
 name: rollback
 description: Roll back a Kamal deployment to a previous image when a release goes bad, and identify or check which versions are deployed. Use when the user says "roll back," "rollback," "revert to the previous version," "go back to the last working deploy," "the deploy is broken, undo it," "which version is running," or "what versions can I roll back to." Covers `kamal rollback [VERSION]`, finding rollback targets with `kamal app containers -q`, and checking versions with `kamal app version` and `kamal version`. For building and shipping new releases, see deploy. For inspecting, stopping, starting, and managing running app containers, see app.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # Kamal Rollback
@@ -84,7 +84,7 @@ There are three distinct "version" questions, each with its own command:
 |----------|---------|-----------------|
 | What app version is running on my servers? | `kamal app version` | The app version currently running on servers |
 | Which versions can I roll back to? | `kamal app containers -q` | Current and old containers (each tagged with its version hash) |
-| What version of Kamal itself do I have? | `kamal version` | The version of Kamal installed (e.g., `2.12.0`) |
+| What version of Kamal itself do I have? | `kamal version` | The version of Kamal installed (e.g., `2.13.0`) |
 
 Don't confuse `kamal app version` (your **app's** deployed version) with `kamal version` (the **Kamal CLI's** version).
 

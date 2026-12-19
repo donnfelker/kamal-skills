@@ -1,8 +1,8 @@
 ---
 name: hooks
-description: Write and wire up Kamal deploy hooks — scripts in `.kamal/hooks` (docker-setup, pre-connect, pre-build, pre-deploy, post-deploy, pre-app-boot, post-app-boot, pre-proxy-reboot, post-proxy-reboot) that run at fixed points in a deploy, plus the `KAMAL_*` env vars (`KAMAL_VERSION`, `KAMAL_PERFORMER`, `KAMAL_HOSTS`, `KAMAL_RECORDED_AT`) passed to them for audit reporting, deploy notifications, CI gates, and load-balancer draining. Use when the user says "add a deploy hook," "run a script before/after deploy," "post-deploy notification," "fail the deploy if CI hasn't passed," "block deploys unless I'm on the VPN," "run a script when kamal-proxy reboots," "where do hooks live," "hooks_path," "hooks_output," "skip hooks," or "what are the KAMAL_ env vars." Covers the `.kamal/hooks` folder from `kamal init`, naming rules, non-zero exit aborting the command, `hooks_path`/`hooks_output`, and `--skip-hooks`. For the deploy sequence these fire within, see deploy. For builds, see build.
+description: Write and wire up Kamal deploy hooks — scripts in `.kamal/hooks` (docker-setup, pre-connect, pre-build, pre-deploy, post-deploy, pre-app-boot, post-app-boot, pre-app-remove, post-app-remove, pre-proxy-reboot, post-proxy-reboot) that run at fixed points in a deploy, plus the `KAMAL_*` env vars (`KAMAL_VERSION`, `KAMAL_PERFORMER`, `KAMAL_HOSTS`, `KAMAL_RECORDED_AT`) passed to them for audit reporting, deploy notifications, CI gates, and load-balancer draining. Use when the user says "add a deploy hook," "run a script before/after deploy," "post-deploy notification," "fail the deploy if CI hasn't passed," "block deploys unless I'm on the VPN," "run a script when kamal-proxy reboots," "where do hooks live," "hooks_path," "hooks_output," "skip hooks," or "what are the KAMAL_ env vars." Covers the `.kamal/hooks` folder from `kamal init`, naming rules, non-zero exit aborting the command, `hooks_path`/`hooks_output`, and `--skip-hooks`. For the deploy sequence these fire within, see deploy. For builds, see build.
 metadata:
-  version: 1.0.1
+  version: 1.1.0
 ---
 
 # Deploy Hooks
@@ -42,6 +42,8 @@ Each hook fires at a documented point. Name your script exactly as the hook name
 | `post-deploy` | After a deploy, redeploy, or rollback | Broadcast a deployment message, register the version with an APM |
 | `pre-app-boot` | Before booting the app container (`kamal app boot`, or via `kamal deploy`) | Prepare for the new container |
 | `post-app-boot` | After booting the app container (`kamal app boot`, or via `kamal deploy`) | Verify or announce the new container |
+| `pre-app-remove` | Before removing the app containers, images and app directories (`kamal app remove`, or via `kamal remove`) | Run cleanup before the app is removed |
+| `post-app-remove` | After removing the app containers, images and app directories (`kamal app remove`, or via `kamal remove`) | Run follow-up steps once removal completes |
 | `pre-proxy-reboot` | Before rebooting the kamal-proxy container (`kamal proxy reboot`) | Drain a server from an external load balancer |
 | `post-proxy-reboot` | After rebooting the kamal-proxy container | Re-enable the server in the load balancer |
 

@@ -70,6 +70,18 @@ Runs after booting the app container when you call `kamal app boot`, or indirect
 
 Docs: https://kamal-deploy.org/docs/hooks/post-app-boot/
 
+### pre-app-remove
+
+Runs before removing the app containers, images and app directories when you call `kamal app remove`, or indirectly via `kamal remove`. The `post-app-remove` hook is called after the removal completes.
+
+Docs: https://kamal-deploy.org/docs/hooks/pre-app-remove/
+
+### post-app-remove
+
+Runs after removing the app containers, images and app directories when you call `kamal app remove`, or indirectly via `kamal remove`.
+
+Docs: https://kamal-deploy.org/docs/hooks/post-app-remove/
+
 ### pre-proxy-reboot
 
 Runs before rebooting the kamal-proxy container when you call `kamal proxy reboot`.

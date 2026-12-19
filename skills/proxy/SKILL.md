@@ -2,7 +2,7 @@
 name: proxy
 description: Configure and operate kamal-proxy, the reverse proxy that gives Kamal zero-downtime deploys on ports 80 and 443. Use when the user wants to route a domain (host/hosts), enable automatic HTTPS via Let's Encrypt (ssl), point the proxy at their app's port (app_port), tune the deploy healthcheck (/up), or adjust response_timeout and buffering — and when they say things like "configure the kamal proxy," "set up SSL for my domain," "add my custom domain," "the proxy isn't routing," "reboot the proxy," "upgrade kamal-proxy," or run kamal proxy boot/reboot/start/stop/details/logs. Covers the proxy config block and the kamal proxy command. For full deploys, see deploy. For enabling the proxy per role, see servers. For starting and stopping the app container, see app. For migrating from Kamal 1.x to kamal-proxy, see upgrade.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # kamal-proxy
@@ -215,7 +215,7 @@ You can also use the `pre-proxy-reboot` and `post-proxy-reboot` hooks to remove 
 
 ### Boot (run) configuration
 
-Options used when **booting the proxy container** — published ports, log size, registry/repository, and the pinned `version` of the kamal-proxy image — live under `proxy/run` in your config. This replaces the deprecated `kamal proxy boot_config`. See the `run` table in [references/config-reference.md](references/config-reference.md).
+Options used when **booting the proxy container** — published ports, log size, registry/repository, and the pinned `version` of the kamal-proxy image, and the client connection timeouts (`KAMAL_PROXY_READ_HEADER_TIMEOUT`, `KAMAL_PROXY_REQUEST_BODY_TIMEOUT`, `KAMAL_PROXY_IDLE_TIMEOUT`, set with `env` in `options`) — live under `proxy/run` in your config. This replaces the deprecated `kamal proxy boot_config`. See the `run` table in [references/config-reference.md](references/config-reference.md).
 
 ## Enable or disable the proxy per role
 
