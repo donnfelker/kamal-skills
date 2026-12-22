@@ -2,7 +2,7 @@
 name: app
 description: Operate and inspect already-running Kamal apps without redeploying. Manage app containers with `kamal app` (boot, start, stop, containers, details, images, version, logs, exec, remove, stale_containers), set maintenance/live mode (`kamal app maintenance --message`, `kamal app live`, `error_pages_path`), see every container with `kamal details`, review what ran on each server with `kamal audit`, print the resolved config with `kamal config`, run one-off and interactive commands with `kamal app exec` (`--primary/-p`, `--interactive/-i`, `--reuse`, `--raw`), and check the installed CLI version with `kamal version`. Use when the user says "boot/start/stop the app," "show running containers," "exec into the app," "open a Rails console," "run a command on all servers," "put the app in maintenance mode," "show the audit log," or "print my Kamal config." For shipping releases, see deploy. For reverting a release, see rollback. For log-driver and OTel/file config, see logging. For kamal-proxy, see proxy.
 metadata:
-  version: 1.0.0
+  version: 1.0.1
 ---
 
 # App Operations with Kamal
@@ -211,7 +211,7 @@ There are two distinct "version" questions, each with its own command:
 | Question | Command | What it returns |
 |----------|---------|-----------------|
 | What app version is running on my servers? | `kamal app version` | The app version currently running on servers |
-| What version of Kamal itself do I have? | `kamal version` | The version of Kamal installed (e.g. `2.12.0`) |
+| What version of Kamal itself do I have? | `kamal version` | The version of Kamal installed (e.g. `2.13.0`) |
 
 Don't confuse `kamal app version` (your **app's** deployed version) with `kamal version` (the **Kamal CLI's** version).
 

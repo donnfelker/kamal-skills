@@ -25,14 +25,14 @@ Adding the `kamal proxy boot_config set` command to a pre-deploy hook ensures it
 
 ## Create the accessory
 
-Add Traefik as an accessory to `config/deploy.yml`, binding to the host port:
+Add Traefik as an accessory to `config/deploy.yml`, binding to the host port. [Accessory ports](https://kamal-deploy.org/docs/configuration/accessories/#port-mappings) must include the address to bind to:
 
 ```yaml
 accessories:
   traefik:
     service: traefik
     image: traefik:v2.10
-    port: 80
+    port: "0.0.0.0:80:80"
     cmd: "--providers.docker"
     options:
       volume:

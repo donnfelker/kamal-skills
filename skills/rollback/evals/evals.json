@@ -66,7 +66,7 @@
     {
       "id": 6,
       "prompt": "what version of kamal do I have installed?",
-      "expected_output": "Should answer with `kamal version`, which returns the installed Kamal version (for example, 2.12.0). Should not conflate this with the deployed app version (`kamal app version`).",
+      "expected_output": "Should answer with `kamal version`, which returns the installed Kamal version (for example, 2.13.0). Should not conflate this with the deployed app version (`kamal app version`).",
       "assertions": [
         "Recommends `kamal version`",
         "States it returns the installed Kamal CLI version",

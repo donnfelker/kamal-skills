@@ -2,7 +2,7 @@
 name: accessories
 description: Run and manage accessory services — databases, Redis, search, and other long-lived dependencies your app needs — through Kamal's `accessories:` configuration and the `kamal accessory` command. Use this when the user says things like "add a MySQL/Postgres/Redis accessory," "run a database with Kamal," "kamal accessory boot," "set up a sidecar/companion service," "my app needs a cache or search container," "persist accessory data with volumes," or "reboot/restart/remove an accessory." Covers defining the accessory (image, host/hosts/role/roles/tag/tags, port, env, files, directories, volumes, network, options, registry, proxy) and operating it with boot, reboot, restart, start, stop, details, logs, exec, and remove. For passing configuration and credentials into accessories, see env and secrets. For scheduled jobs, see cron.
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # Accessories
@@ -115,7 +115,13 @@ Remember: these hosts do not have to appear in your `servers:` configuration.
 
 ### 4. Map ports
 
-Map a port if the accessory needs to be reachable. Binding to `127.0.0.1` keeps it off the public interface — review the [Docker networking](https://docs.docker.com/network/) security note before exposing a port publicly:
+Map a port if the accessory needs to be reachable. Ports must include the address to bind to. Without one, Docker binds the port on all interfaces, which makes it public. Use the full `ip:host:container` form (or `[ip]:host:container` for IPv6):
+
+- `"127.0.0.1:3306:3306"` binds localhost only (private, the usual choice for databases, caches, and other backing services)
+- `"0.0.0.0:3306:3306"` binds all interfaces (public, reachable from the internet; only use it when you mean it)
+- `"[::1]:3306:3306"` is IPv6 localhost
+
+The same applies to ports published with `publish` in `options`. Review Docker's [port publishing](https://docs.docker.com/engine/network/port-publishing/) docs before exposing a port publicly:
 
 ```yaml
     port: "127.0.0.1:3306:3306"

@@ -6,12 +6,12 @@ Official docs: https://kamal-deploy.org/docs/hooks/overview/
 
 ## Contents
 
-- The Nine Hooks (trigger, purpose, special behavior)
+- The Eleven Hooks (trigger, purpose, special behavior)
 - KAMAL_* Environment Variables
 - hooks_path and hooks_output
 - Skipping hooks
 
-## The Nine Hooks
+## The Eleven Hooks
 
 ### docker-setup
 
@@ -69,6 +69,18 @@ Docs: https://kamal-deploy.org/docs/hooks/pre-app-boot/
 Runs after booting the app container when you call `kamal app boot`, or indirectly via `kamal deploy`. Like `pre-app-boot`, with a grouped boot strategy it is called once per deployment group.
 
 Docs: https://kamal-deploy.org/docs/hooks/post-app-boot/
+
+### pre-app-remove
+
+Runs before removing the app containers, images and app directories when you call `kamal app remove`, or indirectly via `kamal remove`. The `post-app-remove` hook is called after the removal completes.
+
+Docs: https://kamal-deploy.org/docs/hooks/pre-app-remove/
+
+### post-app-remove
+
+Runs after removing the app containers, images and app directories when you call `kamal app remove`, or indirectly via `kamal remove`.
+
+Docs: https://kamal-deploy.org/docs/hooks/post-app-remove/
 
 ### pre-proxy-reboot
 

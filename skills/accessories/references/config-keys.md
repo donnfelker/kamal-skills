@@ -87,7 +87,13 @@ A custom command to run in the container if you do not want to use the image def
 
 ## port
 
-Port mapping. Review the [Docker networking](https://docs.docker.com/network/) docs and especially the warning about the security implications of exposing ports publicly.
+Port mapping. Ports must include the address to bind to. Without one, Docker binds the port on all interfaces, which makes it public. Use the full `ip:host:container` form (or `[ip]:host:container` for IPv6):
+
+- `"127.0.0.1:3306:3306"` binds localhost only (private, the usual choice for databases, caches, and other backing services)
+- `"0.0.0.0:3306:3306"` binds all interfaces (public; only use it when you mean it)
+- `"[::1]:3306:3306"` is IPv6 localhost
+
+The same applies to ports published with `publish` in `options`. See Docker's [port publishing](https://docs.docker.com/engine/network/port-publishing/) docs and note the security implications of exposing ports publicly.
 
 ```yaml
     port: "127.0.0.1:3306:3306"
