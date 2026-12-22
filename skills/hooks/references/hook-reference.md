@@ -6,12 +6,12 @@ Official docs: https://kamal-deploy.org/docs/hooks/overview/
 
 ## Contents
 
-- The Nine Hooks (trigger, purpose, special behavior)
+- The Eleven Hooks (trigger, purpose, special behavior)
 - KAMAL_* Environment Variables
 - hooks_path and hooks_output
 - Skipping hooks
 
-## The Nine Hooks
+## The Eleven Hooks
 
 ### docker-setup
 

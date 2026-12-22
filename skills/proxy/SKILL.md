@@ -215,7 +215,7 @@ You can also use the `pre-proxy-reboot` and `post-proxy-reboot` hooks to remove 
 
 ### Boot (run) configuration
 
-Options used when **booting the proxy container** — published ports, log size, registry/repository, and the pinned `version` of the kamal-proxy image, and the client connection timeouts (`KAMAL_PROXY_READ_HEADER_TIMEOUT`, `KAMAL_PROXY_REQUEST_BODY_TIMEOUT`, `KAMAL_PROXY_IDLE_TIMEOUT`, set with `env` in `options`) — live under `proxy/run` in your config. This replaces the deprecated `kamal proxy boot_config`. See the `run` table in [references/config-reference.md](references/config-reference.md).
+Options used when **booting the proxy container** — published ports, log size, registry/repository, the pinned `version` of the kamal-proxy image, and the client connection timeouts (`KAMAL_PROXY_READ_HEADER_TIMEOUT`, `KAMAL_PROXY_REQUEST_BODY_TIMEOUT`, `KAMAL_PROXY_IDLE_TIMEOUT`, set with `env` in `options`) — live under `proxy/run` in your config. This replaces the deprecated `kamal proxy boot_config`. See the `run` table in [references/config-reference.md](references/config-reference.md).
 
 ## Enable or disable the proxy per role
 
